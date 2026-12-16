@@ -1,0 +1,20 @@
+Encoded feature,F score,Selected
+num__Distance_km,1202.1968421636223,True
+num__Distance_squared,1025.3271477780677,True
+num__Preparation_Time_min,82.963766506926,True
+cat__Traffic_Level_High,21.314199212613804,True
+cat__Weather_Snowy,21.29091134729848,True
+cat__Weather_Clear,17.851348612614522,True
+cat__Traffic_Level_Low,10.702717227329613,True
+num__Courier_Experience_yrs,6.3958859793546665,True
+cat__Weather_Rainy,4.925348648740132,True
+cat__Time_of_Day_Afternoon,0.8906972581780064,True
+cat__Vehicle_Type_Scooter,0.7607367374225917,True
+cat__Time_of_Day_Morning,0.6602417734267148,True
+cat__Weather_Windy,0.6402759590057975,False
+cat__Time_of_Day_Night,0.5582234171220432,False
+cat__Vehicle_Type_Car,0.5152265511666707,False
+cat__Time_of_Day_Evening,0.3266664749520527,False
+cat__Traffic_Level_Medium,0.20080471425280838,False
+cat__Weather_Foggy,0.09387724896984623,False
+cat__Vehicle_Type_Bike,0.04882891256980382,False

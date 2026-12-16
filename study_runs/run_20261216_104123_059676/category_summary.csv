@@ -1,0 +1,16 @@
+Feature,Group,Count,Mean_minutes
+Weather,Clear,470,53.08297872340425
+Weather,Foggy,103,59.46601941747573
+Weather,Rainy,204,59.794117647058826
+Weather,Snowy,97,67.11340206185567
+Weather,Windy,96,55.458333333333336
+Traffic_Level,High,197,64.80710659898477
+Traffic_Level,Low,383,52.885117493472585
+Traffic_Level,Medium,390,56.02051282051282
+Time_of_Day,Afternoon,284,56.08098591549296
+Time_of_Day,Evening,293,57.48122866894198
+Time_of_Day,Morning,308,56.12012987012987
+Time_of_Day,Night,85,55.21176470588235
+Vehicle_Type,Bike,503,56.57455268389662
+Vehicle_Type,Car,195,58.2
+Vehicle_Type,Scooter,302,56.04635761589404

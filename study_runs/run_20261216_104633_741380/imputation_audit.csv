@@ -1,0 +1,9 @@
+Feature,Method,Training replacement,Train missing,Test missing
+Distance_km,Median,10.22,0,0
+Preparation_Time_min,Median,17.0,0,0
+Courier_Experience_yrs,Median,5.0,24,6
+Distance_squared,Median,104.4484,0,0
+Weather,Mode,Clear,22,8
+Traffic_Level,Mode,Low,19,11
+Time_of_Day,Mode,Morning,24,6
+Vehicle_Type,Mode,Bike,0,0

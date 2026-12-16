@@ -1,0 +1,5 @@
+Check,Invalid
+Distance <= 0,0
+Preparation < 0,0
+Experience < 0,0
+Delivery time <= 0,0
